@@ -1,4 +1,6 @@
 # Settings Guide
+*created by Kie723, slightly edited by seikur0*
+
 The settings are pretty straightforward, there's a line for a comment which explains each setting. I'll go through each one here as well:
 
 ### (1) Language
