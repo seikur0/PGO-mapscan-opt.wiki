@@ -25,7 +25,7 @@ It has the type, the location as latitude/longitude in degrees and the range in 
     {
      "type": "seikur0_circle",
      "location": [53.0,8.0],
-     "radius": 30
+     "radius": 3300
     }
 
 It has the type, the location as latitude/longitude in degrees and the radius in meters.
