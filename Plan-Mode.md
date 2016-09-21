@@ -59,6 +59,10 @@ empty: Tells you how many areas were empty for each run, if it suddenly increase
 
 emptynum: Tells you how many areas were empty during all runs, shouldn't be too far away from the empty values.
 
+totalnum: How many areas were scanned as part of this file
+
+workers: How many workers were used
+
 retries: Tells you how many retries were used for each run, a cell which first comes up as empty and after a rescan not anymore is a retry (false negative). Some of these are normal.
 
 compromised: Tells you if the time distance between two scans for an area was above 15 minutes at any point, leaving the scan unable to safely detect the spawn point type.
