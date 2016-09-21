@@ -4,13 +4,11 @@ This can be used to scan large areas for spawnpoint data. First you need to crea
 ### seikur0_s2:
 
     {
-     "token": "47b729",
-     "subplan_index": 2,
      "type": "seikur0_s2",
-     "subplans": 2
+     "token": "47b729"
     }
 
-It has the type, the token as google s2 cell token (this one is level 10), then the subplans and subplan_index. So it'll scan all grid points within that s2 cell and you can divide it up into different runs to fit your needs or your number of workers.
+It has the type, the token as google s2 cell token (this one is level 10). So it'll scan all grid points within that s2 cell.
 
 ### seikur0_spir:
 
@@ -36,11 +34,25 @@ It has the type, the location as latitude/longitude in degrees and the radius in
 
     {
      "type": "raw",
-     "location": [53.0,8.0],
-     "locations": [[53.0,8.0],[53.1,8.1],[53.2,8.2]],
+     "id": "something_unique",
+     "locations": [[53.0,8.0],[53.1,8.1],[53.2,8.2]]
     }
 
-It has the type, the location (used to start your workers at) and the scan locations, that you'll actually scan.
+It has the type, the id (used to have a unique filename of the learning file) and the scan locations, that you'll actually scan.
+
+### subplans:
+
+For all these types the two entries subplans and subplan_index can be added to mark the plan as being split into multiple parts, example:
+
+    {
+     "type": "seikur0_spir",
+     "location": [53.0,8.0],
+     "range": 30,
+     "subplans": 2,
+     "subplan_index": 1
+    }
+
+with the example being part 1 of 2. By using that you can divide it up into different runs to fit your needs or your number of workers.
 
 ## Automated Plan Creation
 So for now I included a tool, spawnview.py, which can be used to click level 10 s2 cells in a map to select your planned scan area. Then at the end you can right-click and save the plans. You'll also be able to select into how many parts you want to split each level 10 cell.
