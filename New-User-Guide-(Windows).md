@@ -26,10 +26,10 @@ Ideally the installer should have added the folders ";D:\Python27\;D:\Python27\S
 Go into system settings > system > advanced system settings > environment variables. Then find the Path variable in the system variables. Choose edit and append ";C:\Python27\" to the end, if the "python -V" command wasn't recognized and/or append ";C:\Python27\Scripts" if the "pip -V" command wasn't recognized. Obviously if your Python folder is located somewhere else, change the path in the quotations. Be careful, so you don't accidentally delete parts of the string. With that done, hit the okay button, then repeat step 6 to recheck.
 
 ### Step 8
-In the cmd window, type "pip install -r requirements.txt". It will take some time to download the required python packages and should complete successfully. If not, see the github page for more options on this step. Note: I tried this on an old laptop from scratch and had to upgrade pip, which you can do in the same cmd window by typing "pip install --upgrade pip" I also had to get Visual C++ for Python 2.7: https://www.microsoft.com/en-au/download/details.aspx?id=44266 After doing these two, it worked fine. I'm not sure if upgrading pip helped, but C++ is a necessity.
+In the cmd window, type "pip install -r requirements.txt". It will take some time to download the required python packages and should complete successfully. If not, see the github page for more options on this step. Note: I tried this on an old laptop from scratch and had to upgrade pip, which you can do in the same cmd window by typing "pip install --upgrade pip" As a windows user you have to get Visual C++ for Python 2.7: https://www.microsoft.com/en-au/download/details.aspx?id=44266 After doing these two, it worked fine. I'm not sure if upgrading pip helped, but C++ is a necessity. If the pip install is still giving you troubles after that, you can try getting the problematic package directly as [wheel](http://www.lfd.uci.edu/~gohlke/pythonlibs/) and install it directly with pip.
 
 ### Step 10
-Okay now we can start setting up the scanner. Go to the res folder and you'll see usersettings.json.example Remove the ".example" and edit the document in notepad (right-click -> open with -> Notepad) If you hate Notepad, now is the time to actually get a good editor, [Notepad++](https://notepad-plus-plus.org/download/v6.9.2.html), that's not required though.
+Okay now we can start setting up the scanner. Go to the res folder and you'll see usersettings.json.example Remove the ".example" and edit the document in notepad (right-click -> open with -> Notepad) If you hate Notepad, now is the time to actually get a good editor, [Notepad++](https://notepad-plus-plus.org/download/v6.9.2.html), that's not required though. Profiles with same ids form a scan group. They use the location and the (optional) proxy from the first profile in that group.
 
 ### Step 11
 Go through the settings and familiarize yourself with them, you'll have to edit some things. [Settings Guide](https://github.com/seikur0/PGO-mapscan-opt/wiki/Settings-Guide)
@@ -62,3 +62,18 @@ Rename the new file as the lat and long that you currently have in the usersetti
 
 ### Step 20
 Run the SpawnScan again and you'll see that all your previous locations are included in the scan. With the learning file it'll do spawn point scanning, also called intelligent scanning or simply iscan. In iscan mode you'll need much less accounts to keep it running than before, 20% as an estimate.
+
+
+# Advanced usage / troubleshooting
+
+### encrypt.so errors
+
+For rare OS types you may need to compile the required encrypt.so yourself, see [here](https://github.com/PokemonGoF/PokemonGo-Bot/issues/2966). Compile it, put it into the res folder and add it in the main0.py.
+
+### visualization
+
+You can use https://github.com/brandonshults/pipoam to visualize the whole area and fine select, which points you want, don't ask me for support on it, figure it out yourself or don't use it ;)
+
+### scan area customization
+
+You can use the spawnfix.py file to merge all learning files in its folder into one, then rename that 'mapdata.json' file to fit the parameters of some of your profiles, for example "123.1234_1.1234_30_70.0.json" and it'll scan all the points.
