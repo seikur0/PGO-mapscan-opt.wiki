@@ -66,3 +66,7 @@ compromised: Tells you if the time distance between two scans for an area was ab
 undefined: Tells you how many undefined/-1 type spawn points you got at one glance.
 
 runtimes: Tells you the times each run needed. Should be below ~12 minutes.
+
+## Help wanted
+
+If you complete seikur0_s2 type plans or if you have any learning files created with my tool in general, I'd like to have them, so I can collect them and create a larger database. So if possible I'd like you to send me these files per mail: seikur00@gmail.com I'll share them somewhere, maybe Google Drive, so everyone can access them. Thanks :)
