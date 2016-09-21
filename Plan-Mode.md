@@ -55,7 +55,7 @@ For all these types the two entries subplans and subplan_index can be added to m
 with the example being part 1 of 2. By using that you can divide it up into different runs to fit your needs or your number of workers.
 
 ## Automated Plan Creation
-So for now I included a tool, spawnview.py, which can be used to click level 10 s2 cells in a map to select your planned scan area. Then at the end you can right-click and save the plans. You'll also be able to select into how many parts you want to split each level 10 cell.
+So for now I included a tool, spawnview.py, which can be used to click level 10 s2 cells in a map to select your planned scan area. If you start at an existing marker, you can hold down the left mouse button and pull to add cells in an area. Then at the end you can right-click and save the plans. You'll also be able to select into how many parts you want to split each level 10 cell.
 
 1 part needs ~160 workers, which is above the softban limit for most people.
 
@@ -86,3 +86,16 @@ runtimes: Tells you the times each run needed. Should be below ~12 minutes.
 ## Help wanted
 
 If you complete seikur0_s2 type plans or if you have any learning files created with my tool in general, I'd like to have them, so I can collect them and create a larger database. So if possible I'd like you to send me these files per mail: seikur00@gmail.com I'll share them somewhere, maybe Google Drive, so everyone can access them. Thanks :)
+
+## Why you should prefer s2 plans over the other formats
+
+The s2_seikur0 format combines the google s2 cells with my optimized grid. So yeah first of all, s2 cells are created by google and they know what they're doing. The Pokemon GO app itself relies heavily on s2 cells for all kinds of things like spawnpoint placement, fetching map data from the servers and even biomes. S2 cells are basically a rectangular grid, that covers the whole earth. The genius thing about them is, that they are scaleable.
+
+There are 24 rectangular level 0 cells covering the whole earth. It may look like some regions are not covered or like the cells around the equator have irregular shapes, but that's due to the perspective. And that's also precisely the reason why s2 cells are so useful. We want to divide an area up into other areas of equal size, which is easy to do on a plane, but very hard on a sphere.
+![level 0 cells](http://i.imgur.com/mCFMgRL.png)
+
+Now each of these splits into 4 level 1 cells, each level 1 cell splits into 4 level 2 cells and so on up until a maximum of level 30. At that level every cell covers less than a square cm. It's very easy to calculate the parent cell for each s2 cell, so given a level 30 cell you can easily find the corresponding level 20 cell it's in. Now for every latitude/longitude point on the earth you can easily determine the cell it belongs to and due to the levels you can do that at an arbitrary scale.
+
+If you have a complete level 10 cell scanned rather than a circular or hexagonal one and somebody in that same area wants to do scanning, he doesn't need to ask, where exactly you put your scan area and at which radius. And how the f he's gonna put his own area next to that without overlay or waste while also minding the spatial distortion due to the spherical shape of the earth. He's just gonna scan the neighboring level 10 cells in his area, that you haven't scanned yet.
+
+TL;DR: If you want to share your spawn point data, work together with other people at scanning an area or want to contribute to a global database of spawn points, you better use s2 cells.
