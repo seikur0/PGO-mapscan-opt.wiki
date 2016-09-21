@@ -27,7 +27,9 @@
 	
 9. "Error: The settings file is not in a valid format, No JSON object could be decoded." Any advice?
 	-You messed up the settings file format. Validate the file with this: http://jsonlint.com/
-	Mind your commas and brackets, don't use fancy quotation marks. Change it step by step and revalidate to find the error.
+	Mind your commas and brackets, don't use fancy quotation marks. Change it step by step and revalidate to find the error. For text strings, do use quotation marks, for instance it's
+	
+	`"urls_webhook": ["http://localhost:4000"],`
 	
 10. "It's like its scanning all the spawn points exactly when it shouldn't be./ It's finding less pokemon after catchup."
 	-Well then it's definitely a system clock time issue, don't you think so? The times in the learning file are exact and don't depend on your system clock but on the Niantic one and are pretty reliable as expected from a time based game. There is a line "safetysecs = 3" in the main0.py, you can change it to something higher like 30, that should do the trick, but rather than telling my tool to scan every spawn point 30 seconds late, which may be just in time, if your system clock is faster by 30 seconds, you should just get your system clock synchronized.
