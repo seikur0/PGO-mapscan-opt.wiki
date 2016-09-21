@@ -89,7 +89,7 @@ If you complete seikur0_s2 type plans or if you have any learning files created 
 
 ## Why you should prefer s2 plans over the other formats
 
-The s2_seikur0 format combines the google s2 cells with my optimized grid. So yeah first of all, s2 cells are created by google and they know what they're doing. The Pokemon GO app itself relies heavily on s2 cells for all kinds of things like spawnpoint placement, fetching map data from the servers and even biomes. S2 cells are basically a rectangular grid, that covers the whole earth. The genius thing about them is, that they are scaleable.
+The s2_seikur0 format combines the google s2 cells with my optimized grid. So yeah first of all, s2 cells are created by google and they know what they're doing. The Pokemon GO app itself relies heavily on s2 cells for all kinds of things like spawnpoint placement, fetching map data from the servers and even biomes. S2 cells are basically a rectangular grid, that covers the whole earth. The genius thing about them is, that they are a) scaleable b) easy to calculate with and c) account for spatial distortion due to the spherical shape of the earth.
 
 There are 24 rectangular level 0 cells covering the whole earth. It may look like some regions are not covered or like the cells around the equator have irregular shapes, but that's due to the perspective. And that's also precisely the reason why s2 cells are so useful. We want to divide an area up into other areas of equal size, which is easy to do on a plane, but very hard on a sphere.
 ![level 0 cells](http://i.imgur.com/mCFMgRL.png)
