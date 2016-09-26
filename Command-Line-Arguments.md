@@ -1,5 +1,5 @@
 # Command Line Arguments
-Arguments are not required, but if used, they overwrite the settings in the 'usersettings.json' file, the standard id without arguments is 0.
+Arguments are not required, but if used, they overwrite the settings in the 'usersettings.json' file, the standard id without arguments is 0. The arguments are appended to the `python main0.py` command, for example: `python main0.py -id 1 -p`
 
 '-id': is the id of the worker(s) and determines stuff like the name of the data log file and the place where it will scan, account settings are read from the 'usersettings.json' file
 
