@@ -88,7 +88,7 @@ The property `learn_file` refers to a json file in the following location `res/l
 
 The `<learn_file>.json` should contain one of the options listed under the [Plan Mode](#plan-mode) topic above, and here is an [example](### seikur0_spir:).
 
-I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](##automated-plan-creation) tool, and it spit out 3 files into the following path: `res/learning/learn_plans/new` with these names:
+I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](#automated-plan-creation) tool, and it spit out 3 files into the following path: `res/learning/learn_plans/new` with these names:
 
 - 47b729_1_3.plan
 - 47b729_2_3.plan
