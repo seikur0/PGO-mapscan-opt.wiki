@@ -86,7 +86,7 @@ In the `res/usersettings.json` file you will have a lot of _workers_ expressed i
 
 The property `learn_file` refers to a json file in the following location `res/learning/learn_files/` and the complete path is therefore `res/learning/learn_files/main.json`.
 
-The `<learn_file>.json` should contain one of the options listed under the [Plan Mode](#plan-mode) topic above, and here is an [example](#seikur0-spir).
+The `<learn_file>.json` should contain one of the options listed under the [Plan Mode](#plan-mode) topic above, and here is an [example](#seikur0_s2).
 
 I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](#automated-plan-creation) tool, and it spit out 3 files into the following path: `res/learning/learn_plans/new` with these names:
 
