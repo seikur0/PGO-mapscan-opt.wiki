@@ -57,7 +57,7 @@ with the example being part 1 of 2. By using that you can divide it up into diff
 ## Automated Plan Creation
 So for now I included a tool, spawnview.py, which can be used to click level 10 s2 cells in a map to select your planned scan area. If you start at an existing marker, you can hold down the left mouse button and pull to add cells in an area. Then at the end you can right-click and save the plans. You'll also be able to select into how many parts you want to split each level 10 cell.
 
-_**Tips:** When saving the plans a modal should pop up asking you how many parts you want to split the cell into, if no popup is shown your browser or a browser extension may be blocking the popup. Disable popup blockers or try another browser._
+> _**Tips:** When saving the plans a modal should pop up asking you how many parts you want to split the cell into, if no popup is shown your browser or a browser extension may be blocking the popup. Disable popup blockers or try another browser._
 
 1 part needs ~160 workers, which is above the softban limit for most people.
 
