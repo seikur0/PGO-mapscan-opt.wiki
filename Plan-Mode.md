@@ -97,7 +97,7 @@ I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation]
 Remember that the [`<learn_file>.json`](#seikur0_s2) had a `token` property with the value `47b729`?
 That value refers to the first part of the file names that are common to all of them.
 
-Now copy these files to the following path: `res/learning/learn_plans/id0/`. Note that the example had its worker id set to 0, change the number to match your needs...
+Now copy these files to the following path: `res/learning/learn_plans/id0/`. Note that the example had its worker id set to 0, change the number to match your needs... If you are on a unix system like linux or osx you can use the following command given your current path is `res/learning/learn_plans/new/`, `cp 47b729* ../id0/`
 
 All you need to do now is start the `main0.py` script with the `-p` parameter, to let the script know it should run in plan mode.
 
