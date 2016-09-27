@@ -88,16 +88,16 @@ The property `learn_file` refers to a json file in the following location `res/l
 
 The `<learn_file>.json` should contain one of the options listed under the [Plan Mode](#plan-mode) topic above, and here is an [example](#seikur0_s2).
 
-I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](#automated-plan-creation) tool, and it spit out 3 files into the following path: `res/learning/learn_plans/new` with these names:
+I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](#automated-plan-creation) tool, and it spit out 3 files into the following path: `res/learning/learn_plans/new/` with these names:
 
-- 47b729_1_3.plan
-- 47b729_2_3.plan
-- 47b729_3_3.plan
+- `47b729_1_3.plan`
+- `47b729_2_3.plan`
+- `47b729_3_3.plan`
 
-Remember that the `<learn_file>.json` had a `token` property with the value `47b729`?
+Remember that the [`<learn_file>.json`](#seikur0_s2) had a `token` property with the value `47b729`?
 That value refers to the first part of the file names that are common to all of them.
 
-Now copy these files to the following path: `res/learning/learn_plans/id0`. Note that the example had its worker id set to 0, change the number to match your needs...
+Now copy these files to the following path: `res/learning/learn_plans/id0/`. Note that the example had its worker id set to 0, change the number to match your needs...
 
 All you need to do now is start the `main0.py` script with the `-p` parameter, to let the script know it should run in plan mode.
 
