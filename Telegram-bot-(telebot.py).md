@@ -1,6 +1,6 @@
 _created by @nodex0 with help on fixes from @seikur0 and traductions by @CaptainPoireau and @dikkedeur_
 
-The telebot is a Telegram bot designed to work with the local database. The bots aim is to send to different users nearby interesting pokemon, receiving just notifications from around himself and not from the whole map. The bot features:
+The telebot is a Telegram bot for multiple users using the same big map. The bots aim is to send to different users nearby interesting pokemon, receiving just notifications from around himself and not from the whole map. The bot features:
 * customizable messages with unicode compatibility, so you can use every strange non-ascii character
 * custom settings on a per user basis, every user can customize his location, radius, and ignored pokemon
 * fancy button interface on Telegram, users don't need to understand commands, just click around
