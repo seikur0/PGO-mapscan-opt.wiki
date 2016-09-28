@@ -10,9 +10,13 @@ The telebot is a Telegram bot for multiple users using the same big map. The bot
 
 ![](http://i.imgur.com/Pen0ezy.png)
 
+## Getting started
+
+After updating your configuration file `telebotsettings.json` with the appropriate settings, start the bot script with `python telebot.py`. Now message the bot on telegram with the command `/start`, and your are good to go!
+
 ## Settings file (telebotsettings.json in res folder)
 
-The telebotsettings.json.example file without comments looks like this:
+The `telebotsettings.json.example` file without comments looks like this:
 ```
 {
 	"language" : "english",
