@@ -56,10 +56,6 @@ For all these types the two entries subplans and subplan_index can be added to m
 
 with the example being part 1 of 2. By using that you can divide it up into different runs to fit your needs or your number of workers.
 
-## Executing Plans
-
-Running _python main0.py -p -id #_ will instruct it to run in planning mode and execute the plans stored in `res/learning/learn_plans/id#`, where # is the id of the worker group you want to start. When a scan completes, the spawn point data will be written to `/res/learning/learn_files`. The run will continue until all plans in the subdirectory are complete.
-
 ## Automated Plan Creation
 For now I included a tool, spawnview.py, which can be used to click level 10 s2 cells in a map to select your planned scan area. If you start at an existing marker, you can hold down the left mouse button and pull to add cells in an area. Then at the end you can right-click and save the plans. You'll also be able to select into how many parts you want to split each level 10 cell.
 
@@ -104,6 +100,26 @@ That value refers to the first part of the file names that are common to all of 
 Now copy these files to the following path: `res/learning/learn_plans/id0/`. Note that the example had its worker id set to 0, change the number to match your needs... If you are on a unix system like linux or osx you can use the following command given your current path is `res/learning/learn_plans/new/`, `cp 47b729* ../id0/`
 
 All you need to do now is start the `main0.py` script with the `-p` parameter, to let the script know it should run in plan mode: `python main0.py -p -id 0`
+
+### Building learning files with the Plan Mode
+
+Running `python main0.py -p -id #` will instruct it to run in planning mode and execute the plans stored in `res/learning/learn_plans/id#/`, where # is the id of the worker group you want to start. When a scan completes, the spawn point data will be written to `res/learning/learn_files/`. The run will continue until all plans in the subdirectory are complete.
+
+### Using the learning files built by the Plan Mode
+
+In the directory `res/learning/learn_files/` you will find all the learning files created. If you want to use a single learn file just reference that file name `<learn_file>.json` without the `.json` part in the main profile's json object.  
+_`<learn_file>` is a substitute for any file name, example: `seikur0_s2__463a37__1_3__70.0.json` (but not a good name, so you should probably rename it)_
+
+    "profiles": [
+        {
+            "id": 0,
+            "type": "ptc",
+            "username": "ptcAccountNr1Name",
+            ...
+            "learn_file": "<learn_file>"
+        }]
+
+However if you have multiple learning files created by the Plan Mode, you need to merge them into one file with the `spawnfix.py` python script located at the root of the project. Place the `spawnfix.py` file together with only the `json` files you want to merge in a directory and execute the script with `python spawnfix.py`. It should generate a `mapdata_rename_this.json` file which for obvious reason is the file you need to rename and reference in the main profile's json object, and don't forget to put it in the `res/learning/learn_files/` directory.
 
 ## Quality of the scan files
 
