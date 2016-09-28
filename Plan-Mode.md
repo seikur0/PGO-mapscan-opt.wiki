@@ -1,7 +1,7 @@
 # Plan Mode
 This can be used to scan large areas for spawnpoint data. First you need to create plans, there are 4 different formats for this, 'seikur0_s2', 'seikur0_spir', 'seikur0_circle' and 'raw'. Now you may already wonder, why I named these formats after myself. The reason is simple, with this planning upgrade I meant to create a standard for large scale spawn point scanning. For this I created a very efficient grid covering the earth with circles in a very efficient way, so these three formats use this grid and thus it's very specific.
 
-New plans are stored in the subdirectory `res/learning/learn_plans`. Create a subdirectory for your worker group id number if one doesn't already exist. Workers with id 0 will execute plans from `res/learning/learn_plans/id0`. Plan files are JSON format, but they are saved with the extension .plan. The filename doesn't matter:
+New plans are stored in the subdirectory `res/learning/learn_plans`. Create a subdirectory for your worker group id number if one doesn't already exist. Workers with id 0 will execute plans from `res/learning/learn_plans/id0`. Plan files are JSON format, but they are saved with the extension `.plan`. The filename doesn't matter:
 
 ### seikur0_s2:
 
@@ -99,11 +99,11 @@ Create your plan file(s) using one of the above formats and save the plan(s) to 
 Remember that the [`<learn_file>.json`](#seikur0_s2) had a `token` property with the value `47b729`?
 That value refers to the first part of the file names that are common to all of them.
 
-Now copy these files to the following path: `res/learning/learn_plans/id0/`. Note that the example had its worker id set to 0, change the number to match your needs... If you are on a unix system like linux or osx you can use the following command given your current path is `res/learning/learn_plans/new/`, `cp 47b729* ../id0/`
+Now copy these files to the following path: `res/learning/learn_plans/id0/`. Note that the example had its worker id set to 0, change the number to match your needs...
 
 ### How to build the learning files (using the plan files)
 
-Running `python main0.py -p -id #` will instruct it to run in planning mode and execute the plans stored in `res/learning/learn_plans/id#/`, where # is the id of the worker group you want to start. When a scan completes, the spawn point data will be written to `res/learning/learn_files/`. The run will continue until all plans in the subdirectory are complete.
+Running `python main0.py -p -id #` will instruct it to run in planning mode and execute the plans stored in `res/learning/learn_plans/id#/`, where # is the id of the worker group you want to start. When a scan completes, the spawn point data will be written to `res/learning/learn_files/`. The run will continue until all plans in the subdirectory are complete, and create one learning file for each plan file.
 
 ### How to use the learning files created (using the plan files)
 
