@@ -90,7 +90,7 @@ In the `res/usersettings.json` file you will have a lot of _workers_ expressed i
             "learn_file": "main"
         }]
 
-The property `learn_file` refers to a json file containing spawn points detected by the planning phase in the following location `res/learning/learn_files/`. The complete path is therefore `res/learning/learn_files/main.json`. When main0.py is started in iscan mode (without the -p parameter), it will load the main.json file and begin intelligent scanning. This will not work until you have generated the data file using plan mode.
+The property `learn_file` refers to a json file containing spawn points detected by the planning phase in the following location `res/learning/learn_files/`. The complete path is therefore `res/learning/learn_files/main.json`. When `main0.py` is started in iscan mode _(without the -p parameter)_, it will load the `main.json` file and begin intelligent scanning. This will not work until you have generated the data file using plan mode.
 
 Create your plan file(s) using one of the above formats and save the plan(s) to `res/learning/learn_plans/id0`. For example, I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](#automated-plan-creation) tool, and it spit out 3 files into the following path: `res/learning/learn_plans/new/` with these names:
 
