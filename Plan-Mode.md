@@ -1,7 +1,7 @@
 # Plan Mode
 This can be used to scan large areas for spawnpoint data. First you need to create plans, there are 4 different formats for this, 'seikur0_s2', 'seikur0_spir', 'seikur0_circle' and 'raw'. Now you may already wonder, why I named these formats after myself. The reason is simple, with this planning upgrade I meant to create a standard for large scale spawn point scanning. For this I created a very efficient grid covering the earth with circles in a very efficient way, so these three formats use this grid and thus it's very specific.
 
-New plans are stored in the subdirectory 'res/learning/learn_plans'. Create a subdirectory for your worker group id number if one doesn't already exist. Workers with id 0 will execute plans from 'res/learning/learn_plans/id0'. Plan files are JSON format, but they are saved with the extension .plan. The filename doesn't matter:
+New plans are stored in the subdirectory `res/learning/learn_plans`. Create a subdirectory for your worker group id number if one doesn't already exist. Workers with id 0 will execute plans from `res/learning/learn_plans/id0`. Plan files are JSON format, but they are saved with the extension .plan. The filename doesn't matter:
 
 ### seikur0_s2:
 
@@ -58,7 +58,7 @@ with the example being part 1 of 2. By using that you can divide it up into diff
 
 ## Executing Plans
 
-Running _python main0.py -p -id #_ will instruct it to run in planning mode and execute the plans stored in 'res/learning/learn_plans/id#', where # is the id of the worker group you want to start. When a scan completes, the spawn point data will be written to '/res/learning/learn_files'. The run will continue until all plans in the subdirectory are complete.
+Running _python main0.py -p -id #_ will instruct it to run in planning mode and execute the plans stored in `res/learning/learn_plans/id#`, where # is the id of the worker group you want to start. When a scan completes, the spawn point data will be written to `/res/learning/learn_files`. The run will continue until all plans in the subdirectory are complete.
 
 ## Automated Plan Creation
 For now I included a tool, spawnview.py, which can be used to click level 10 s2 cells in a map to select your planned scan area. If you start at an existing marker, you can hold down the left mouse button and pull to add cells in an area. Then at the end you can right-click and save the plans. You'll also be able to select into how many parts you want to split each level 10 cell.
@@ -69,7 +69,7 @@ For now I included a tool, spawnview.py, which can be used to click level 10 s2 
 
 2 parts need ~80 workers and so on
 
-Now the plans will be saved in the 'res/learning/learn_plans/new' folder. To use the plans with the id0 profile move them from that folder into the id0 folder, same with other ids. Then start the scanner as described in the Executing Plans section. It'll start working through all these plans at a rate of ~one plan/hour, slightly more.
+Now the plans will be saved in the `res/learning/learn_plans/new` folder. To use the plans with the id0 profile move them from that folder into the id0 folder, same with other ids. Then start the scanner as described in the Executing Plans section. It'll start working through all these plans at a rate of ~one plan/hour, slightly more.
 
 ## Plan Mode Example
 
@@ -92,7 +92,7 @@ In the `res/usersettings.json` file you will have a lot of _workers_ expressed i
 
 The property `learn_file` refers to a json file containing spawn points detected by the planning phase in the following location `res/learning/learn_files/`. The complete path is therefore `res/learning/learn_files/main.json`. When main0.py is started in iscan mode (without the -p parameter), it will load the main.json file and begin intelligent scanning. This will not work until you have generated the data file using plan mode.
 
-Create your plan file(s) using one of the above formats and save the plan(s) to 'res/learning/learn_plans/id0'. For example, I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](#automated-plan-creation) tool, and it spit out 3 files into the following path: 'res/learning/learn_plans/new/' with these names:
+Create your plan file(s) using one of the above formats and save the plan(s) to `res/learning/learn_plans/id0`. For example, I divided one lvl 10 s2 cell into three parts with the [Automated Plan Creation](#automated-plan-creation) tool, and it spit out 3 files into the following path: `res/learning/learn_plans/new/` with these names:
 
 - `47b729_1_3.plan`
 - `47b729_2_3.plan`
