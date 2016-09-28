@@ -63,7 +63,7 @@ Running _python main0.py -p -id #_ will instruct it to run in planning mode and 
 ## Automated Plan Creation
 For now I included a tool, spawnview.py, which can be used to click level 10 s2 cells in a map to select your planned scan area. If you start at an existing marker, you can hold down the left mouse button and pull to add cells in an area. Then at the end you can right-click and save the plans. You'll also be able to select into how many parts you want to split each level 10 cell.
 
-> _**Tips:** When saving the plans a modal should pop up asking you how many parts you want to split the cell into, if no popup is shown your browser or a browser extension may be blocking the popup. Disable popup blockers or try another browser._
+> _**Tips:** When saving the plans a popup window should appear asking you how many parts you want to split the cell(s) into, if no popup is shown your browser or a browser extension may be blocking the popup. Disable popup blockers or try another browser._
 
 1 part needs ~160 workers, which is above the softban limit for most people.
 
@@ -84,8 +84,8 @@ In the `res/usersettings.json` file you will have a lot of _workers_ expressed i
             "proxy": "",
             "coordinates":
             {
-                "lat": 58.000,
-                "lng": 5.000
+                "lat": X,
+                "lng": Y
             },
             "learn_file": "main"
         }]
@@ -103,7 +103,7 @@ That value refers to the first part of the file names that are common to all of 
 
 Now copy these files to the following path: `res/learning/learn_plans/id0/`. Note that the example had its worker id set to 0, change the number to match your needs... If you are on a unix system like linux or osx you can use the following command given your current path is `res/learning/learn_plans/new/`, `cp 47b729* ../id0/`
 
-All you need to do now is start the `main0.py` script with the `-p` parameter, to let the script know it should run in plan mode: _python main0.py -p -id 0_
+All you need to do now is start the `main0.py` script with the `-p` parameter, to let the script know it should run in plan mode: `python main0.py -p -id 0`
 
 ## Quality of the scan files
 
