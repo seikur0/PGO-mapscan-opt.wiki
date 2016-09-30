@@ -55,7 +55,7 @@ Now I mentioned that a radius of 30 would need about 60 accounts. To explain, th
 If you're getting around 10mins a run, then after an hour, you'll get a .json file with your lat/long as the filename (located in the res folder). This is your first spawn file. You can then change coordinates in the usersettings file and do a different location for another hour, and keep going until you have all the spawn files you want.
 
 ### Step 18
-Copy all your .json files into the root folder and then double click on your SpawnFix.bat file and it'll merge all of them into a new file: mapdata_rename_this
+Copy all your .json files into the root folder and then double click on your SpawnFix.bat file and it'll merge all of them into one file, which gets created in the same folder, `mapdata_rename_this.json`, this is the one you want, see step 19. It also creates `mapdata_readable_can delete.json`, you can look inside to see the spawn points listed in an easily readable format, however this file is not needed for the scan at all and can be deleted.
 
 ### Step 19
 Rename the new file as the lat and long that you currently have in the usersettings file (it'll be the same name as the most recent json file you generated from a scan) and then copy it back into the res folder, replacing the existing file if necessary.
