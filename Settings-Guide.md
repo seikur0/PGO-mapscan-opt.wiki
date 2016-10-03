@@ -10,7 +10,7 @@ Straight forward, english/german supported.
 File size in MB, after which it backs up the log file and starts a new one. Just leave as 10.
 
 ### (3) Scan Range
-This is your scan radius from the center point, e.g. home or work. Basically it's 120m(393ft) x range. The default is 30, which is pretty huge tbh. You'll need about 70 PTC accounts to do this accurately. It depends on how rural your area is, rural areas take longer. If you have 30 accounts, you should set it to a radius of around 15 instead. Note: If you don't want to make too many accounts but still want a large radius around your center point, it's easy to do but will just require more runs, so just use google maps to calculate how far out from your home point you want to go. 30 is good because it's ~10-15mins drive away.
+This is your scan radius in meters from the center point, e.g. home or work. The default is 3300, which is pretty large. You'll need about 70 PTC accounts to do this accurately. It depends on how rural your area is, rural areas take longer. If you have 30 accounts, you should set it to a radius of around 1500 instead. Note: If you don't want to make too many accounts but still want a large radius around your center point, it's easy to do but will just require more runs, so just use google maps to calculate how far out from your home point you want to go. 3300 is good because it's ~10-15mins drive away.
 
 ### (4) Scan Interval
 Leave at 600, for smartscan it won't matter anymore and for pre smartscan you likely want it to be at that value.
