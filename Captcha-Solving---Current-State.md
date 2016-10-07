@@ -8,9 +8,9 @@ Right now, you can put a file named token_captcha.txt into the res folder. Then 
 
 3. Wait until you get a message with "Hit return to read captcha token from res/token_captcha.txt file." back from the tool, it's important to only continue after that.
 
-4. Go to https://pgorelease.nianticlabs.com/ (preferably with Firefox, because you can copy alerts with it) Now you can click that bookmark(let) from step 2 and you'll get the captcha.
+4. Go to https://pgorelease.nianticlabs.com/ (preferably with Firefox, because you can copy alerts with it. Safari on OSX will also let you copy alerts) Now you can click that bookmark(let) from step 2 and you'll get the captcha.
 
-5. After solving the captcha, it'll give an alert with a pretty long string back, mark all of it by clicking it multiple times and then use Strg+C to copy all of it.
+5. After solving the captcha, it'll give an alert with a pretty long string back, mark all of it by clicking it multiple times and then use Ctrl+C to copy all of it.
 
 6. Paste it into the file from step 1 and save that.
 
