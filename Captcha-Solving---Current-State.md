@@ -6,7 +6,7 @@ Right now, you can put a file named token_captcha.txt into the res folder. Then 
 
 2. Copy the javascript from [here](http://pastebin.com/rBn4iKVG). Create a new bookmark and enter the whole javascript string into the url field, save it.
 
-3. Wait until you get a message with "Hit return to read captcha token from res/token_captcha.txt file." back from the tool, it's important to only continue after that.
+3. Wait until you get a message with "Hit return to read captcha token from res/token_captcha.txt file." back from the main0.py command window, it's important to only continue after that. After that message, you wait another 10-20 seconds.
 
 4. Go to https://pgorelease.nianticlabs.com/ (preferably with Firefox, because you can copy alerts with it. Safari on OSX will also let you copy alerts) Now you can click that bookmark(let) from step 2 and you'll get the captcha.
 
