@@ -8,4 +8,6 @@ Welcome to the PGO-mapscan-opt wiki!
 
 [Plan Mode](https://github.com/seikur0/PGO-mapscan-opt/wiki/Plan-Mode)
 
+[Captcha Solving - Current State](https://github.com/seikur0/PGO-mapscan-opt/wiki/Captcha-Solving---Current-State)
+
 [FAQ](https://github.com/seikur0/PGO-mapscan-opt/wiki/FAQ)
